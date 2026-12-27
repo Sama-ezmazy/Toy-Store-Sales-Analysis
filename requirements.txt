@@ -1,0 +1,6 @@
+pandas>=2.0
+jupyter
+
+# Only for loading the tables from SQL Server
+# sqlalchemy>=2.0
+# pyodbc

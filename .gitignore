@@ -1,0 +1,6 @@
+# Created by the notebook (about 126 MB, over the GitHub limit)
+data/stores_analysis.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
